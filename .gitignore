@@ -1,0 +1,27 @@
+# Ejecutables y objetos
+*/bin/*
+*/obj/*
+*.o
+*.exe
+*.out
+
+# Datos generados
+datos/*.csv
+datos/snapshots/*/*.csv
+
+# Visualizaciones
+visualizacion/output/*.png
+visualizacion/output/*.gif
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
