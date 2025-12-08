@@ -1,0 +1,34 @@
+# Archivos compilados
+*.o
+*.out
+*.a
+
+# Ejecutables
+bin/
+sir_seq
+sir_omp
+
+# Resultados temporales
+*.csv
+*.gif
+*.mp4
+snapshots/
+datos/snapshots/
+resultados/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+.env
